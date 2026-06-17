@@ -1,0 +1,27 @@
+String Metodlar :
+
+Clone() : String değişkeni ile oluşturduğumuz içeriğin bir klonunu oluşturarak kopyasını çıkartır.
+
+Contains() : Metot ile belirtilen karakter veya cümlenin string değişkeni içerisinde var olup olmama durumuna göre kontrol sağlar. Eğer varsa True yoksa False şeklinde geri döndürür.
+
+IndexOf() : String değişkeni içerisinde metot ile belirtilen karakteri arar ve değişkendeki konumunu geri gönderir.
+
+ToLower() : String değişkeni içerisindeki metnin tüm karakterlerini küçük harf yapar.
+
+ToUpper() : String değişkeni içerisindeki metnin tüm karakterlerini büyük harf yapar.
+
+Insert()  : String değişkeni içerisindeki metnin metot ile belirlenen pozisyonuna ekleme yapar.
+
+Remove() : String değişkeni içeresindeki metin üzerinde silme işlemleri uygular.
+
+Replace() : String değişkeni içerisindeki metni veya karakteri başka bir metin veya karakter ile değiştirmek için kullanılır.
+
+Split() : String değişkeni içerisindeki metni belirtilen karaktere göre parçalara bölme işlemi yapar.
+
+Trim() : String değişkeni içerisindeki metnin başlangıcındaki ve bitişindeki boşlukları kaldırır.
+
+Substring() : String değişkeni içerisindeki metinden belirli bir bölümü almak için kullanılır.
+
+PadRight() : String değişkeni içerisindeki metine, metotta belirtilen karakteri istenen sayı kadar metnin sağına ekleme işlemi yapar.
+
+PadLeft() : String değişkeni içerisindeki metine, metotta belirtilen karakteri istenen sayı kadar metinin soluna ekleme işlemi yapar.

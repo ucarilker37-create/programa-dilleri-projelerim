@@ -1,0 +1,3 @@
+string.Format : Nesne değerini, belirtilen biçimler temel alınarak metinlere dönüştürür ve bunları başka bir metne ekler.
+
+string s = String.Format("{0} Tarihinde sıcaklık değeri {1}°C.", DateTime.Now, 20.4);

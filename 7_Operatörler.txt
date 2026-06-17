@@ -1,0 +1,22 @@
+OPERATÖRLER :
+
++	--> Topalama
+-	--> Çýkarma
+*	--> Çarpma
+/	--> Bölme
+++	--> Bir Arttýr
+--	--> Bir Azalt
++=5	--> Beþ Arttýr
+-=5	--> Beþ Azalt
+*=5	--> Beþ Katýný Al
+>	--> Büyüktür
+<	--> Küçüktür
+>=	--> Büyük eþit
+<=	--> Küçük Eþit
+%	--> Bülümünden Kalan (MOD)
+!=	--> Eþit Deðil
+<>	--> Eþit Deðil
+&&	--> Ve
+||	--> Veya
+=	--> Deðer Atama
+==	--> Karþýlaþtýrma

@@ -1,0 +1,2 @@
+Breakpoint : İşaretlendiği satırda programın durmasını sağlar. Bu sayede geliştirici o anda programdaki hatayı daha kolay bulabilir. Breakpoint koymak için istediğimiz satırda sol tarafta bulunan çubuk üzerine tıklayabilir yada imleç satır üzerindeyken F9 tuşu kullanılabilir. Mevcut satırı çalıştırıp bir alt satıra geçmek için F10 tuşu kullanılırken, alt metod ve fonksiyonlara geçmek için F11 tuşu kullanılır.
+

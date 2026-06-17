@@ -1,0 +1,24 @@
+Şart İfadeleri : İstenen şart sağlandığında yada sağlanmadığında istenen kodun çalıştırılmasını sağlayan yapılardır.
+
+if (şart)
+{
+	// Şart sağlanıyorsa istenen kod buraya yazılır.
+}
+else
+{
+	// Şart sağlanmıyorsa istenen kod buraya yazılır.
+}
+
+Döngüler : Belirtilen değer aralığı boyunca yada istenen şart sağlandığı veya sağlanmadığı sürece istenen kodları tekrarlı olarak çalıştıran yapılardır.
+
+for : Belirtilen başlangıç ve bitiş değerleri arasındaki sayılar kadar istenen kodu tekrarlı çalıştıran döngülerdir.
+
+while : İstenen şart sağlandığı yada sağlanmadığı sürece istenen kodu tekrarlı çalıştıran döngülerdir.
+
+foreach : Bir veri kümesi içerisindeki değerler kadar istenen kodu tekrarlı çalıştıran döngülerdir. 
+
+
+
+
+
+

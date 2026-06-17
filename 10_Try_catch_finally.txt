@@ -1,0 +1,18 @@
+TRY, CATCH ve FINALLY :
+
+try
+{
+    // Normal kodun yazıldığı alan.
+}
+catch (Exception ex)
+{ 
+    // Eğer hataya düşerse çalıştırılması istenen kodların yazıldığı alan.
+
+    Console.WriteLine(ex.Message); 
+}
+finally
+{
+    // Her durumda (normal ya da hatalı) mutlaka çalıştırılması istenen kodların yazıldığı alan.
+
+    Console.ReadKey();
+}

@@ -1,0 +1,12 @@
+Microsoft Visual Studio (VS) : Microsoft firması tarafından geliştirilen yazılım geliştirme platformudur. 
+Genellikle Microsoft Windows işletim sistemi yüklü olan sistemlere yazılım geliştirmeyi sağlar.
+
+Lisans Versiyonları : Community (Ücretsiz),Professional, Enterprise (En kapsamlısı)
+
+Program Versiyonları : Visual Studio 2015 / 2017 / 2019 / 2022
+
+.Net Framework : Microsoft tarafından geliştirilen, 
+açık İnternet protokolleri ve standartları üzerine kurulmuş bir uygulama geliştirme platformu. Visual studio programında geliştirilen bir yazılımın başka bilgisayarda çalışabilmesi için .net framework platformunun en az aynı versiyonunun o bilgisayarda 
+kurulu olması gereklidir.
+
+.Net Framework Versiyonları : 2.0 / 3.0 / 3.5 / 4.0 / 5.0 / 6.0

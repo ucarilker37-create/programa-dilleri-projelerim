@@ -1,0 +1,8 @@
+PROJE DOSYALARININ KAYDEDİLMESİ : 
+
+D:\ PROGS
+	BACKUP  : Tarih sırasına göre yedekler buraya kaydedilir.
+	TEST    : Test edilmesi gereken kodlar yeni bir proje ile buraya kaydedilir.
+	VS2022  : Visual Studio 2022 Projeleri buraya kaydedilir.
+
+NOT : Visual Studio Programı böyle kayıt yapmaz. Yazılımcının dosyaları bu şekilde kaydetmesi dosyaların yönetimini daha kolay hale getirir.

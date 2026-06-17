@@ -1,0 +1,42 @@
+ÖRN : Kullanıcı tarafından girilen satır sayısı kadar her satırda bir fazla * sembolü ekleyerek ekrana yazan konsol uygulamasının C# dilinde kodunu yazınız.
+
+4 => 
+
+*
+**
+***
+****
+
+
+
+
+namespace PROJE17
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            try
+            {
+                Console.Write("Satır Sayısını Giriniz : ");
+                int Sayi = Convert.ToInt32(Console.ReadLine());
+
+                string Sonuc = string.Empty;
+
+                for (int i = 0; i < Sayi; i++)
+                {
+                    Sonuc += "*";
+                    Console.WriteLine(Sonuc);
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("HATA : {0}", ex.ToString());
+            }
+            finally
+            {
+                Console.ReadKey();
+            }
+        }
+    }
+}

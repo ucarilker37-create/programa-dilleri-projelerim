@@ -1,0 +1,4 @@
+ÖRN: 1’e ve kendisinden başka hiçbir sayıya tam olarak bölünemeyen sayılara asal sayı denir. Buna göre kullanıcı tarafından girilen başlangıç ve bitiş değerleri arasındaki (bu sayılar dahil) asal sayıları araya boşluk koyup ekrana yazan konsol uygulamasının C# dilinde kodunu yazınız.
+
+
+

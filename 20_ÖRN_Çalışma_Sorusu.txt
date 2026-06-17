@@ -1,0 +1,1 @@
+ÖRN : Kullanı tarafından girilen kişi isminin, Türk Dil Kurumu web sayfasına bağlanarak Kişi Adları Sözlüğü'nden anlamını ekrana yazdıran konsol uygulamasının C# dilinde kodunu yazınız.

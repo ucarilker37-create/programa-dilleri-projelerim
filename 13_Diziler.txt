@@ -1,0 +1,28 @@
+Dizi : Aynı veri türüne sahip birden fazla veriyi tek bir değişken ismi ile tutmayı sağlayan değişkenlerdir.
+
+ÖRN : 
+
+int[] SayiDizisi = new int[3];
+SayiDizisi[0] = 5;
+SayiDizisi[1] = 6;
+SayiDizisi[2] = 7;
+
+Console.WriteLine(SayiDizisi[0]);
+
+--> 5
+
+Not : string veriler aynı zamanda char dizisidir.
+
+string sehir = "Ankara";
+
+Console.WriteLine(sehir[0]);
+
+--> 'A'
+
+Not : Dizinin eleman sayısı Dizi.Length ile alınır.
+
+ÖRN :
+
+int[] SayiDizisi = new int[2];
+
+int ElemanSayisi = SayiDizisi.Length;

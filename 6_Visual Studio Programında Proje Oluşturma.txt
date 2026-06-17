@@ -1,0 +1,30 @@
+Visual Studio Programında Proje Oluşturma :
+
+1) Visual Studio programında proje oluşturmadan önce mutlaka solution (SLN) dosyası oluşturmak gereklidir.
+
+Solution (SLN) : Proje ile ilgili gerekli bilgilerin bulunduğu dosyadır.
+
+Bunun için;
+
+Dosya / Yeni / Proje menüsü ile açılan formda Boş Çözüm (Blank Solution) seçilir. Proje genel adı (ÖRN: PROJELER) ve kaydedileceği yer girilerek dosya oluşturulur. Oluşturulan dosya Visual Studio arayüzünde sağ tarafta bulunan çözüm gezgini (solution explorer) alanında görüntülenir. Bu alan projedeki bütün dosya ve kaynakların listelendiği alandır. Görünüm menüsünden bu alan açılabilir.
+
+2) Çözüm gezgininde sln dosyasına sağ tık / Ekle / Yeni Proje menüsü ile açılan formda Konsol Uygulaması seçilir. Sonraki butonu ile açılan formda proje adı (ÖRN : PROJE1) girilir. Konum kısmında değişiklik yapılmaz. Sonraki butonu ile açılan formda framework versiyonu seçilir (.net Framework 6.0). Oluştur butonu ile proje oluşturulur.
+
+NOT :
+
+Konsol Uygulamasında;
+
+Console.write("Metin");  --> Girilen metni ekrana yazdırır. İmleç aynı satırda kalır.
+
+Console.writeLine("Metin");  --> Girilen metni ekrana yazdırır. İmleç alt satıra geçer.
+
+Console.ReadLine(); --> Ekrana girilen değeri karakter türünde alır.
+
+Console.ReadKey();  --> Basılan klavye tuşunu dinler.
+
+
+
+
+
+
+

@@ -1,0 +1,25 @@
+Visual Studio Platformunda Proje Türleri:
+
+1) Windows Uygulaması : Geliştirilen yazılımın bir kurulum (setup) dosyasıile ilgili bilgisayara kurularak kullanılmasını sağlayan proje türüdür.
+
+Avantajı : Cihaz özelliklerine erişim en üst seviyededir. Dezavantajı : Sadece kurulu olan bilgisayarda program kullanılabilir.
+
+2) Web Uygulaması : Geliştirilen yazılımın bir sunucu bilgisayara (server)kurularak ona erişen bütün cihazlarda kullanılmasını sağlar.
+
+Avantajı : Sunucuya erişebilen bütün cihazlar yazılımı kullanabilir.
+Dezavantajı : Cihaz özelliklerine erişim sınırlıdır.
+
+3) Mobil Uygulaması : Mobil cihazlara yazılım geliştirmeyi sağlayan proje türüdür.
+
+4) Servis Uygulaması : Uzaktaki bir veri  kaynağına erişerek kendi uygulamamızdan işlem yapmamızı sağlayan servisler geliştirmeyi sağlar.
+
+ÖRN : Kimlik no ile işlem yapmayı sağlayan nvi uygulaması.
+
+
+
+
+
+
+
+
+

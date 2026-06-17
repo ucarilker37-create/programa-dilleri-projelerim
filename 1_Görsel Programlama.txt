@@ -1,0 +1,18 @@
+Görsel Programlama : Kullanıcıların program öğelerini metinsel olarak belirtmek yerine grafiksel olarak değiştirerek programlar oluşturmasını sağlayan bir programlama türüdür.
+
+Programlama Dili : Yazılımcının bir algoritmayı ifade etmek amacıyla, bir bilgisayara ne yapmasını istediğini anlatmasının tektipleştirilmiş yoludur.
+
+Yaygın Olarak Kullanılan Diller :
+
+C
+C++
+C# (C Sharp)
+Java
+PHP
+VB (Visual Basic)
+Python
+Kotlin
+Swift
+Objective C
+
+C#, Microsoft tarafından geliştirilen sunucu ve gömülü sistemleri çalıştırmak için tasarlanmış programlama dilidir.
